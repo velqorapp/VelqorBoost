@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velqor Boost</title>
+<meta name="claude:search" content="Landing page for Velqor Boost, a Windows 10 and 11 PC optimizer. Visitors read what it cleans and tunes, compare the Free and Pro editions, see yearly and lifetime prices, and download or buy. Dark page with a blue and violet brand, a drawn app window as the hero picture, Polish and English text.">
+<meta name="description" content="Velqor Boost — czyszczenie i przyspieszanie Windows 10/11. Wersja darmowa i Pro.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232B5BD7'/%3E%3Cstop offset='1' stop-color='%237B4DFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Cpath d='M24 26H40L50 56L66 18L74 30L56 76H44Z' fill='%23fff'/%3E%3Cpath d='M66 18L80 22L72 34Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0d12;--bg2:#11141b;--card:#171b24;--line:#262c39;--ink:#eef0f5;--mute:#9097a8;--blue:#4f8cff;--vio:#7b4dff;--ok:#3dd68c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.4vw,56px);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:700;letter-spacing:-.015em}
+h3{font-size:19px;font-weight:600}
+p{margin:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid transparent;font-size:16px}
+.btn.pri{background:var(--blue);color:#fff}
+.btn.pri:hover{background:#6a9dff}
+.btn.sec{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn.sec:hover{background:var(--card)}
+.btn:focus-visible,button:focus-visible{outline:3px solid #9cc0ff;outline-offset:2px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgba(11,13,18,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-family:"Inter Tight",sans-serif;font-size:19px;text-decoration:none}
+.brand svg{width:32px;height:32px}
+nav .links{display:flex;gap:22px;margin-left:auto}
+nav .links a{text-decoration:none;color:var(--mute)}
+nav .links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--mute);font:600 14px Inter,sans-serif;min-width:44px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--card);color:var(--ink)}
+@media(max-width:760px){nav .links{display:none}.lang{margin-left:auto}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 520px at 75% 10%,rgba(79,140,255,.20),transparent 60%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero p.lead{font-size:18px;color:#c5cad6;margin:18px 0 28px;max-width:34em}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .note{margin-top:16px;font-size:14px}
+
+/* app mock */
+.app{border-radius:16px;background:#0e1014;border:1px solid #2a2f3a;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.03) inset;overflow:hidden;font-size:13px}
+.app .bar{height:34px;display:flex;align-items:center;gap:8px;padding:0 12px;background:#14171d;border-bottom:1px solid #22262f;color:#8b91a1}
+.app .bar b{flex:1;font-weight:500}
+.app .bar i{width:10px;height:10px;border-radius:2px;border:1.5px solid #5a6070;display:inline-block}
+.app .body{display:grid;grid-template-columns:150px minmax(0,1fr);min-height:330px}
+.app .side{background:#14171d;border-right:1px solid #22262f;padding:14px 10px;display:flex;flex-direction:column;gap:4px}
+.app .side span{padding:8px 10px;border-radius:7px;color:#8b91a1}
+.app .side span.on{background:#222733;color:#e8eaf0;box-shadow:inset 3px 0 0 var(--blue)}
+.app .main{padding:18px;display:grid;gap:12px;align-content:start}
+.app .hero2{flex-wrap:wrap;border-radius:12px;padding:16px;background:linear-gradient(135deg,#2b5bd7,#7b4dff);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.app .hero2 b{font-size:15px}
+.app .hero2 em{font-style:normal;background:#fff;color:#2b3a8c;border-radius:8px;padding:7px 11px;font-weight:600;white-space:nowrap}
+.app .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.app .tile{background:#1b1f27;border:1px solid #2a2f3a;border-radius:10px;padding:12px}
+.app .tile .n{font:600 24px "Inter Tight",sans-serif;margin:4px 0 8px}
+.meter{height:7px;border-radius:4px;background:#2c313c;overflow:hidden}
+.meter s{display:block;height:100%;border-radius:4px;background:var(--blue)}
+.app .rows{background:#1b1f27;border:1px solid #2a2f3a;border-radius:10px;padding:10px 12px;display:grid;gap:8px}
+.app .row{display:flex;justify-content:space-between;gap:10px}
+.app .row span:last-child{color:#e8eaf0;font-weight:600}
+@media(max-width:520px){.app .body{grid-template-columns:minmax(0,1fr)}.app .side{display:none}}
+
+/* features */
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.feat svg{width:36px;height:36px;margin-bottom:14px}
+.feat p{color:var(--mute);margin-top:8px}
+
+/* safety */
+.safe{background:var(--bg2)}
+.safe .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+@media(max-width:860px){.safe .wrap{grid-template-columns:minmax(0,1fr)}}
+.steps{display:grid;gap:12px}
+.steps div{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.steps b{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(61,214,140,.14);color:var(--ok)}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px;align-items:stretch}
+@media(max-width:900px){.plans{grid-template-columns:minmax(0,1fr)}}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.plan.best{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue),0 20px 60px rgba(79,140,255,.18)}
+.plan .tag{align-self:flex-start;font-size:13px;font-weight:600;color:#fff;background:var(--blue);padding:3px 10px;border-radius:999px}
+.plan .price{font:700 40px/1 "Inter Tight",sans-serif}
+.plan .price small{font:500 16px Inter,sans-serif;color:var(--mute)}
+.plan ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;flex:1}
+.plan li{padding-left:26px;position:relative}
+.plan li::before{content:"";position:absolute;left:2px;top:7px;width:12px;height:7px;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg)}
+.plan li.no{color:var(--mute)}
+.plan li.no::before{border:0;border-top:2px solid #555b68;transform:none;top:11px;width:12px;height:0}
+.vat{margin-top:16px;font-size:14px}
+.beta{margin-top:22px;padding:16px 18px;border-radius:14px;background:rgba(61,214,140,.10);border:1px solid rgba(61,214,140,.35);color:#c9f5de}
+.btn.soon{opacity:.55;pointer-events:none}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+summary::after{content:"+";color:var(--mute);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin-top:10px;max-width:60em}
+.faq{max-width:860px}
+
+/* final cta + footer */
+.final{background:linear-gradient(135deg,#2b5bd7,#5a49e6);color:#fff}
+.final .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+.final .btn.pri{background:#fff;color:#22307a}
+.final .btn.sec{border-color:rgba(255,255,255,.5);color:#fff}
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Velqor Boost">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B5BD7"/><stop offset="1" stop-color="#7B4DFF"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#lg)"/><path d="M24 26H40L50 56L66 18L74 30L56 76H44Z" fill="#fff"/><path d="M66 18L80 22L72 34Z" fill="#fff"/></svg>
+      Velqor Boost
+    </a>
+    <div class="links">
+      <a href="#features" data-t="nFeat">Funkcje</a>
+      <a href="#pricing" data-t="nPrice">Cennik</a>
+      <a href="#faq" data-t="nFaq">FAQ</a>
+    </div>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="lang-pl" type="button" aria-pressed="true">PL</button>
+      <button id="lang-en" type="button" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1 data-t="h1">Szybszy Windows bez ryzyka</h1>
+      <p class="lead" data-t="lead">Velqor Boost usuwa śmieci i pamięć podręczną przeglądarek, wyłącza zbędne programy z autostartu i włącza sprawdzone ustawienia wydajności. Każdą zmianę można cofnąć.</p>
+      <div class="cta">
+        <a class="btn pri" id="dl1" href="#download" data-t="dl">Pobierz za darmo</a>
+        <a class="btn sec buy" href="#pricing" data-t="buy">Kup Pro</a>
+      </div>
+      <p class="note mute" data-t="req">Windows 10 i 11, 64-bit · bez reklam i dodatkowych programów</p>
+    </div>
+
+    <div class="app" aria-label="Velqor Boost window">
+      <div class="bar"><b>Velqor Boost</b><i></i><i></i><i></i></div>
+      <div class="body">
+        <div class="side">
+          <span class="on" data-t="mOv">Przegląd</span>
+          <span data-t="mCl">Czyszczenie</span>
+          <span data-t="mSt">Autostart</span>
+          <span data-t="mPw">Zasilanie</span>
+          <span data-t="mTw">Ustawienia</span>
+          <span data-t="mLi">Licencja</span>
+        </div>
+        <div class="main">
+          <div class="hero2"><b data-t="mHero">Przyspiesz komputer jednym kliknięciem</b><em data-t="mGo">Szybka optymalizacja</em></div>
+          <div class="tiles">
+            <div class="tile"><span class="mute" data-t="mCpu">Procesor</span><div class="n">18%</div><div class="meter"><s style="width:18%"></s></div></div>
+            <div class="tile"><span class="mute" data-t="mRam">Pamięć RAM</span><div class="n">63%</div><div class="meter"><s style="width:63%;background:#a78bfa"></s></div></div>
+          </div>
+          <div class="rows">
+            <div class="row"><span class="mute" data-t="mTmp">Pliki tymczasowe</span><span>2,4 GB</span></div>
+            <div class="row"><span class="mute" data-t="mBr">Pamięć podręczna Chrome</span><span>860 MB</span></div>
+            <div class="row"><span class="mute" data-t="mUp">Pamięć podręczna aktualizacji</span><span>1,1 GB</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <h2 data-t="fH">Wszystko, czego potrzebuje wolny komputer</h2>
+    <div class="feat" id="feat"></div>
+  </div>
+</section>
+
+<section class="band safe">
+  <div class="wrap">
+    <div>
+      <h2 data-t="sH">Bezpieczne z założenia</h2>
+      <p class="mute" style="margin-top:14px;max-width:34em" data-t="sP">Optymalizatory często psują system. Velqor Boost działa ostrożnie: nie usuwa Twoich plików, haseł ani historii i nie grzebie w rejestrze na ślepo.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="pricing">
+  <div class="wrap">
+    <h2 data-t="pH">Prosty cennik</h2>
+    <p class="mute" style="margin-top:12px" data-t="pP">Zacznij za darmo. Pro odblokowuje czyszczenie i wszystkie ustawienia. Jeden klucz działa na 2 komputerach.</p>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <div class="price">0 zł</div>
+        <ul id="lFree"></ul>
+        <a class="btn sec" href="#download" data-t="dl">Pobierz za darmo</a>
+      </div>
+      <div class="plan">
+        <h3 data-t="yH">Pro na rok</h3>
+        <div class="price">29,99 zł <small data-t="yr">/ rok</small></div>
+        <ul id="lYear"></ul>
+        <a class="btn sec buy" href="#" data-t="buyY">Kup na rok</a>
+      </div>
+      <div class="plan best">
+        <span class="tag" data-t="best">Najlepszy wybór</span>
+        <h3 data-t="lH">Pro na zawsze</h3>
+        <div class="price">69,99 zł <small data-t="once">jednorazowo</small></div>
+        <ul id="lLife"></ul>
+        <a class="btn pri buy" href="#" data-t="buyL">Kup na zawsze</a>
+      </div>
+    </div>
+    <p class="beta" id="beta" hidden data-t="beta">Velqor Boost jest teraz w becie: wszystkie funkcje Pro są za darmo. Sprzedaż ruszy wkrótce.</p>
+    <p class="vat mute" data-t="vat">Płatność i podatki obsługuje Polar. Klucz przychodzi e-mailem od razu po zakupie.</p>
+  </div>
+</section>
+
+<section class="band" id="faq" style="background:var(--bg2)">
+  <div class="wrap faq">
+    <h2 data-t="qH" style="margin-bottom:12px">Pytania</h2>
+    <div id="qa"></div>
+  </div>
+</section>
+
+<section class="band final" id="download">
+  <div class="wrap">
+    <div>
+      <h2 data-t="cH">Wypróbuj za darmo</h2>
+      <p style="margin-top:10px;opacity:.9" data-t="cP">Instalator dla Windows 10 i 11 (64-bit). Pro możesz kupić później, w samej aplikacji.</p>
+    </div>
+    <div class="cta" style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn pri" id="dl2" href="https://github.com/pixelspaceowner/VelqorBoost/releases/latest" data-t="dlI">Pobierz instalator</a>
+      <a class="btn sec buy" href="#" data-t="buy">Kup Pro</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Velqor</span>
+    <span data-t="sup">Pomoc: napisz na adres podany w e-mailu z kluczem</span>
+    <span data-t="mor">Sprzedawca i obsługa płatności: Polar Software Inc.</span>
+  </div>
+</footer>
+
+<script>
+{
+// false = beta: everything free, buy buttons show "soon". Set true when sales open.
+const SALES_OPEN = false;
+const BUY = "https://buy.polar.sh/polar_cl_2t3J0UZnm1iqIrnqouiq0IOZ7HHEXoN9Vt7Fx2110uM";
+const DOWNLOAD = "https://github.com/pixelspaceowner/VelqorBoost/releases/latest";
+
+const icon = (d, c) => `<svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="${c}" opacity=".16"/><path d="${d}" fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const ICONS = {
+  clean: icon("M12 13h12M15 13v-2h6v2M13.5 13l1 12h7l1-12", "#4f8cff"),
+  start: icon("M14 11l10 7-10 7z", "#3dd68c"),
+  power: icon("M19 8l-7 11h6l-1 9 7-11h-6z", "#f5b83d"),
+  tune: icon("M11 13h14M11 18h14M11 23h14M15 11v4M21 16v4M17 21v4", "#a78bfa"),
+  game: icon("M11 15h14a3 3 0 013 3v3a3 3 0 01-5 2l-2-2h-6l-2 2a3 3 0 01-5-2v-3a3 3 0 013-3zM14 17v4M12 19h4", "#ff5d6c"),
+  eye: icon("M8 18s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7zM18 21a3 3 0 100-6 3 3 0 000 6z", "#4f8cff")
+};
+
+const T = {
+  pl: {
+    nFeat:"Funkcje", nPrice:"Cennik", nFaq:"FAQ",
+    h1:"Szybszy Windows bez ryzyka",
+    lead:"Velqor Boost usuwa śmieci i pamięć podręczną przeglądarek, wyłącza zbędne programy z autostartu i włącza sprawdzone ustawienia wydajności. Każdą zmianę można cofnąć.",
+    dl:"Pobierz za darmo", buy:"Kup Pro", req:"Windows 10 i 11, 64-bit · bez reklam i dodatkowych programów",
+    mOv:"Przegląd", mCl:"Czyszczenie", mSt:"Autostart", mPw:"Zasilanie", mTw:"Ustawienia", mLi:"Licencja",
+    mHero:"Przyspiesz komputer jednym kliknięciem", mGo:"Szybka optymalizacja", mCpu:"Procesor", mRam:"Pamięć RAM",
+    mTmp:"Pliki tymczasowe", mBr:"Pamięć podręczna Chrome", mUp:"Pamięć podręczna aktualizacji",
+    fH:"Wszystko, czego potrzebuje wolny komputer",
+    feats:[
+      ["clean","Czyszczenie dysku","Pliki tymczasowe, pamięć podręczna aktualizacji, zrzuty błędów, kosz oraz cache Chrome, Edge, Firefox i Yandex. Hasła i historia zostają."],
+      ["start","Autostart","Zobacz, co uruchamia się z Windows, i wyłącz zbędne programy jednym przełącznikiem — tak jak w Menedżerze zadań."],
+      ["power","Maksymalna wydajność","Włącz ukryty plan zasilania Windows, w którym procesor i dyski nie zwalniają."],
+      ["tune","Sprawdzone ustawienia","10 ustawień wydajności: szybsze menu, wyłączone aplikacje w tle, mniej efektów wizualnych."],
+      ["game","Dla graczy","Tryb gry, wyłączenie nagrywania Xbox Game DVR w tle i sprzętowe planowanie GPU."],
+      ["eye","Prywatność","Mniej telemetrii, bez reklam w menu Start i bez identyfikatora reklamowego."]
+    ],
+    sH:"Bezpieczne z założenia",
+    sP:"Optymalizatory często psują system. Velqor Boost działa ostrożnie: nie usuwa Twoich plików, haseł ani historii i nie grzebie w rejestrze na ślepo.",
+    steps:["Przed zmianami tworzy punkt przywracania systemu.","Każde ustawienie wyłączysz tym samym przełącznikiem.","Autostart wyłącza tak jak Windows — programy zostają na dysku.","Zapisuje dziennik wszystkich działań."],
+    pH:"Prosty cennik", pP:"Zacznij za darmo. Pro odblokowuje czyszczenie i wszystkie ustawienia. Jeden klucz działa na 2 komputerach.",
+    yH:"Pro na rok", yr:"/ rok", lH:"Pro na zawsze", once:"jednorazowo", best:"Najlepszy wybór", buyY:"Kup na rok", buyL:"Kup na zawsze",
+    free:[["Monitor CPU, RAM i dysków",1],["Analiza śmieci",1],["Zarządzanie autostartem",1],["Czyszczenie",0],["Ustawienia wydajności i prywatności",0],["Plan maksymalnej wydajności",0]],
+    pro:["Wszystko z wersji Free","Czyszczenie jednym kliknięciem","10 ustawień wydajności i prywatności","Plan maksymalnej wydajności","2 komputery na klucz"],
+    yearX:"Aktualizacje przez cały rok", lifeX:"Aktualizacje na zawsze",
+    vat:"Płatność i podatki obsługuje Polar. Klucz przychodzi e-mailem od razu po zakupie.",
+    qH:"Pytania",
+    qa:[
+      ["Czy to bezpieczne?","Tak. Velqor Boost usuwa tylko pliki tymczasowe i pamięć podręczną, a przed zmianami ustawień proponuje utworzenie punktu przywracania. Każde ustawienie można cofnąć."],
+      ["Dlaczego program prosi o uprawnienia administratora?","Czyszczenie folderów systemowych, plany zasilania i część ustawień Windows wymagają uprawnień administratora. Bez nich program nie mógłby nic zmienić."],
+      ["Czym różni się subskrypcja od licencji na zawsze?","Pro na rok kosztuje 29,99 zł i odnawia się co roku, możesz ją anulować w dowolnym momencie. Pro na zawsze to jednorazowa płatność 69,99 zł."],
+      ["Na ilu komputerach działa klucz?","Na dwóch. Aby przenieść klucz na inny komputer, kliknij „Odłącz klucz” w zakładce Licencja."],
+      ["Czy działa bez internetu?","Tak. Internet jest potrzebny tylko do aktywacji klucza, a Pro działa offline do 14 dni między sprawdzeniami."],
+      ["Jak skontaktować się z pomocą?","Odpowiedz na e-mail z kluczem albo napisz na adres pomocy podany na stronie płatności."]
+    ],
+    cH:"Wypróbuj za darmo", cP:"Instalator dla Windows 10 i 11 (64-bit). Pro możesz kupić później, w samej aplikacji.", dlI:"Pobierz instalator",
+    sup:"Pomoc: odpowiedz na e-mail z kluczem", mor:"Sprzedawca i obsługa płatności: Polar",
+    beta:"Velqor Boost jest teraz w becie: wszystkie funkcje Pro są za darmo. Sprzedaż ruszy wkrótce.", soon:"Wkrótce", betaBadge:"Beta: Pro za darmo"
+  },
+  en: {
+    nFeat:"Features", nPrice:"Pricing", nFaq:"FAQ",
+    h1:"A faster Windows, without the risk",
+    lead:"Velqor Boost clears junk and browser caches, turns off startup apps you don't need and applies proven performance settings. Every change can be undone.",
+    dl:"Download free", buy:"Buy Pro", req:"Windows 10 and 11, 64-bit · no ads, no bundled software",
+    mOv:"Overview", mCl:"Cleanup", mSt:"Startup", mPw:"Power", mTw:"Tweaks", mLi:"License",
+    mHero:"Speed up your PC in one click", mGo:"Quick optimize", mCpu:"Processor", mRam:"Memory",
+    mTmp:"Temporary files", mBr:"Chrome cache", mUp:"Update cache",
+    fH:"Everything a slow PC needs",
+    feats:[
+      ["clean","Disk cleanup","Temp files, update cache, crash dumps, Recycle Bin and Chrome, Edge, Firefox and Yandex caches. Passwords and history stay."],
+      ["start","Startup","See what launches with Windows and turn off what you don't need with one switch, just like Task Manager."],
+      ["power","Ultimate Performance","Turn on the hidden Windows power plan where the CPU and disks never slow down."],
+      ["tune","Proven tweaks","10 performance settings: faster menus, no background apps, fewer visual effects."],
+      ["game","For gamers","Game Mode, Xbox Game DVR background recording off, and hardware GPU scheduling."],
+      ["eye","Privacy","Less telemetry, no ads in the Start menu and no advertising ID."]
+    ],
+    sH:"Safe by design",
+    sP:"Optimizers often break Windows. Velqor Boost is careful: it never touches your files, passwords or history, and doesn't poke at the registry blindly.",
+    steps:["Creates a system restore point before changes.","Every tweak turns off with the same switch.","Disables startup apps the way Windows does — nothing is uninstalled.","Keeps a log of everything it does."],
+    pH:"Simple pricing", pP:"Start free. Pro unlocks cleanup and every tweak. One key works on 2 PCs.",
+    yH:"Pro for a year", yr:"/ year", lH:"Pro forever", once:"one-time", best:"Best value", buyY:"Buy yearly", buyL:"Buy lifetime",
+    free:[["CPU, RAM and disk monitor",1],["Junk analysis",1],["Startup manager",1],["Cleanup",0],["Performance and privacy tweaks",0],["Ultimate Performance plan",0]],
+    pro:["Everything in Free","One-click cleanup","10 performance and privacy tweaks","Ultimate Performance plan","2 PCs per key"],
+    yearX:"Updates for the whole year", lifeX:"Updates forever",
+    vat:"Payment and taxes are handled by Polar. Your key arrives by email right after purchase.",
+    qH:"Questions",
+    qa:[
+      ["Is it safe?","Yes. Velqor Boost only removes temporary files and caches, and offers to create a restore point before changing settings. Every tweak can be undone."],
+      ["Why does it ask for administrator rights?","Cleaning system folders, power plans and some Windows settings need administrator rights. Without them it couldn't change anything."],
+      ["Yearly or lifetime?","Pro for a year is 29.99 zł and renews yearly; cancel any time. Pro forever is a one-time 69.99 zł."],
+      ["How many PCs does a key cover?","Two. To move a key to another PC, click “Unlink key” on the License tab."],
+      ["Does it work offline?","Yes. The internet is only needed to activate the key, and Pro works offline for up to 14 days between checks."],
+      ["How do I contact support?","Reply to the email with your key, or write to the support address shown on the checkout page."]
+    ],
+    cH:"Try it free", cP:"Installer for Windows 10 and 11 (64-bit). You can buy Pro later, right in the app.", dlI:"Download installer",
+    sup:"Support: reply to the email with your key", mor:"Seller and payments: Polar",
+    beta:"Velqor Boost is in beta: every Pro feature is free right now. Sales start soon.", soon:"Coming soon", betaBadge:"Beta: Pro is free"
+  }
+};
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+
+function render(lang) {
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-t]").forEach(el => { if (t[el.dataset.t] != null) el.textContent = t[el.dataset.t]; });
+  document.getElementById("feat").innerHTML = t.feats.map(([i,h,p]) => `<article>${ICONS[i]}<h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join("");
+  document.getElementById("steps").innerHTML = t.steps.map(s => `<div><b>✓</b><span>${esc(s)}</span></div>`).join("");
+  document.getElementById("lFree").innerHTML = t.free.map(([s,ok]) => `<li class="${ok?"":"no"}">${esc(s)}</li>`).join("");
+  document.getElementById("lYear").innerHTML = [...t.pro, t.yearX].map(s => `<li>${esc(s)}</li>`).join("");
+  document.getElementById("lLife").innerHTML = [...t.pro, t.lifeX].map(s => `<li>${esc(s)}</li>`).join("");
+  document.getElementById("qa").innerHTML = t.qa.map(([q,a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+  document.getElementById("lang-pl").setAttribute("aria-pressed", lang === "pl");
+  document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en");
+  if (!SALES_OPEN) {
+    document.querySelectorAll(".buy").forEach(a => {
+      if (a.closest(".plan")) { a.textContent = t.soon; a.classList.add("soon"); a.setAttribute("aria-disabled", "true"); a.removeAttribute("href"); }
+      else { a.textContent = t.betaBadge; a.href = "#pricing"; }
+    });
+  }
+  try { localStorage.setItem("vb-lang", lang); } catch (e) {}
+}
+
+if (SALES_OPEN) document.querySelectorAll(".buy").forEach(a => { a.href = BUY; a.rel = "noopener"; });
+document.getElementById("beta").hidden = SALES_OPEN;
+document.getElementById("dl1").href = DOWNLOAD;
+document.getElementById("lang-pl").addEventListener("click", () => render("pl"));
+document.getElementById("lang-en").addEventListener("click", () => render("en"));
+
+let start = "pl";
+try { start = localStorage.getItem("vb-lang") || ((navigator.language || "").toLowerCase().startsWith("pl") ? "pl" : "en"); } catch (e) {}
+render(start);
+}
+</script>
+</body>
+</html>
