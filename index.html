@@ -141,6 +141,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
     <div class="lang" role="group" aria-label="Language">
       <button id="lang-pl" type="button" aria-pressed="true">PL</button>
       <button id="lang-en" type="button" aria-pressed="false">EN</button>
+      <button id="lang-ru" type="button" aria-pressed="false">RU</button>
     </div>
   </div>
 </nav>
@@ -243,10 +244,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   <div class="wrap">
     <div>
       <h2 data-t="cH">Wypróbuj za darmo</h2>
-      <p style="margin-top:10px;opacity:.9" data-t="cP">Instalator dla Windows 10 i 11 (64-bit). Pro możesz kupić później, w samej aplikacji.</p>
+      <p style="margin-top:10px;opacity:.9" data-t="cP">Dla Windows 10 i 11 (64-bit). Pobierz zip, rozpakuj i uruchom VelqorBoost.exe. Pro możesz kupić później, w samej aplikacji.</p>
     </div>
     <div class="cta" style="display:flex;flex-wrap:wrap;gap:12px">
-      <a class="btn pri" id="dl2" href="download/VelqorBoost-win-x64.zip" data-t="dlI">Pobierz instalator</a>
+      <a class="btn pri" id="dl2" href="download/VelqorBoost-win-x64.zip" data-t="dlI">Pobierz</a>
       <a class="btn sec buy" href="#" data-t="buy">Kup Pro</a>
     </div>
   </div>
@@ -313,7 +314,7 @@ const T = {
       ["Czy działa bez internetu?","Tak. Internet jest potrzebny tylko do aktywacji klucza, a Pro działa offline do 14 dni między sprawdzeniami."],
       ["Jak skontaktować się z pomocą?","Odpowiedz na e-mail z kluczem albo napisz na adres pomocy podany na stronie płatności."]
     ],
-    cH:"Wypróbuj za darmo", cP:"Instalator dla Windows 10 i 11 (64-bit). Pro możesz kupić później, w samej aplikacji.", dlI:"Pobierz instalator",
+    cH:"Wypróbuj za darmo", cP:"Dla Windows 10 i 11 (64-bit). Pobierz zip, rozpakuj i uruchom VelqorBoost.exe. Pro możesz kupić później, w samej aplikacji.", dlI:"Pobierz",
     sup:"Pomoc: odpowiedz na e-mail z kluczem", mor:"Sprzedawca i obsługa płatności: Polar",
     beta:"Velqor Boost jest teraz w becie: wszystkie funkcje Pro są za darmo. Sprzedaż ruszy wkrótce.", soon:"Wkrótce", betaBadge:"Beta: Pro za darmo"
   },
@@ -352,9 +353,48 @@ const T = {
       ["Does it work offline?","Yes. The internet is only needed to activate the key, and Pro works offline for up to 14 days between checks."],
       ["How do I contact support?","Reply to the email with your key, or write to the support address shown on the checkout page."]
     ],
-    cH:"Try it free", cP:"Installer for Windows 10 and 11 (64-bit). You can buy Pro later, right in the app.", dlI:"Download installer",
+    cH:"Try it free", cP:"For Windows 10 and 11 (64-bit). Download the zip, unpack it and run VelqorBoost.exe. You can buy Pro later, right in the app.", dlI:"Download",
     sup:"Support: reply to the email with your key", mor:"Seller and payments: Polar",
     beta:"Velqor Boost is in beta: every Pro feature is free right now. Sales start soon.", soon:"Coming soon", betaBadge:"Beta: Pro is free"
+  },
+  ru: {
+    nFeat:"Функции", nPrice:"Цены", nFaq:"FAQ",
+    h1:"Быстрый Windows без риска",
+    lead:"Velqor Boost удаляет мусор и кэш браузеров, отключает лишние программы в автозагрузке и включает проверенные настройки производительности. Любое изменение можно отменить.",
+    dl:"Скачать бесплатно", buy:"Купить Pro", req:"Windows 10 и 11, 64-бит · без рекламы и лишних программ",
+    mOv:"Обзор", mCl:"Очистка", mSt:"Автозагрузка", mPw:"Питание", mTw:"Твики", mLi:"Лицензия",
+    mHero:"Ускорь компьютер в один клик", mGo:"Быстрая оптимизация", mCpu:"Процессор", mRam:"Память",
+    mTmp:"Временные файлы", mBr:"Кэш Chrome", mUp:"Кэш обновлений",
+    fH:"Всё, что нужно медленному компьютеру",
+    feats:[
+      ["clean","Очистка диска","Временные файлы, кэш обновлений, дампы ошибок, корзина и кэш Chrome, Edge, Firefox и Яндекса. Пароли и история остаются."],
+      ["start","Автозагрузка","Смотри, что запускается вместе с Windows, и отключай лишнее одним переключателем, как в Диспетчере задач."],
+      ["power","Максимальная производительность","Включает скрытую схему питания Windows, в которой процессор и диски не сбрасывают частоту."],
+      ["tune","Проверенные твики","10 настроек производительности: быстрее меню, без фоновых приложений, меньше визуальных эффектов."],
+      ["game","Для геймеров","Игровой режим, отключение фоновой записи Xbox Game DVR и аппаратное планирование GPU."],
+      ["eye","Приватность","Меньше телеметрии, без рекламы в меню «Пуск» и без рекламного идентификатора."]
+    ],
+    sH:"Безопасно по умолчанию",
+    sP:"Оптимизаторы часто ломают систему. Velqor Boost действует осторожно: не трогает твои файлы, пароли и историю и не лезет в реестр вслепую.",
+    steps:["Перед изменениями создаёт точку восстановления.","Любой твик выключается тем же переключателем.","Автозагрузку отключает так же, как Windows: программы остаются на диске.","Ведёт журнал всех действий."],
+    pH:"Простые цены", pP:"Начни бесплатно. Pro открывает очистку и все твики. Один ключ работает на 2 компьютерах.",
+    yH:"Pro на год", yr:"/ год", lH:"Pro навсегда", once:"один раз", best:"Выгоднее всего", buyY:"Купить на год", buyL:"Купить навсегда",
+    free:[["Мониторинг процессора, памяти и дисков",1],["Анализ мусора",1],["Управление автозагрузкой",1],["Очистка",0],["Твики производительности и приватности",0],["Схема максимальной производительности",0]],
+    pro:["Всё из Free","Очистка в один клик","10 твиков производительности и приватности","Схема максимальной производительности","2 компьютера на ключ"],
+    yearX:"Обновления весь год", lifeX:"Обновления навсегда",
+    vat:"Оплату и налоги обрабатывает Polar. Ключ приходит на почту сразу после покупки.",
+    qH:"Вопросы",
+    qa:[
+      ["Это безопасно?","Да. Velqor Boost удаляет только временные файлы и кэш, а перед изменением настроек предлагает создать точку восстановления. Любой твик можно отменить."],
+      ["Зачем программе права администратора?","Очистка системных папок, схемы питания и часть настроек Windows требуют прав администратора. Без них программа ничего не смогла бы изменить."],
+      ["Подписка или навсегда?","Pro на год стоит 29,99 zł и продлевается каждый год, отменить можно в любой момент. Pro навсегда это разовый платёж 69,99 zł."],
+      ["На скольких компьютерах работает ключ?","На двух. Чтобы перенести ключ на другой компьютер, нажми «Отвязать ключ» на вкладке «Лицензия»."],
+      ["Работает без интернета?","Да. Интернет нужен только для активации ключа, а Pro работает офлайн до 14 дней между проверками."],
+      ["Как связаться с поддержкой?","Ответь на письмо с ключом или напиши на адрес поддержки, указанный на странице оплаты."]
+    ],
+    cH:"Попробуй бесплатно", cP:"Для Windows 10 и 11 (64-бит). Скачай zip, распакуй и запусти VelqorBoost.exe. Pro можно купить потом, прямо в программе.", dlI:"Скачать",
+    sup:"Поддержка: ответь на письмо с ключом", mor:"Продавец и платежи: Polar",
+    beta:"Velqor Boost сейчас в бете: все функции Pro бесплатны. Продажи скоро.", soon:"Скоро", betaBadge:"Бета: Pro бесплатно"
   }
 };
 
@@ -372,6 +412,7 @@ function render(lang) {
   document.getElementById("qa").innerHTML = t.qa.map(([q,a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
   document.getElementById("lang-pl").setAttribute("aria-pressed", lang === "pl");
   document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en");
+  document.getElementById("lang-ru").setAttribute("aria-pressed", lang === "ru");
   if (!SALES_OPEN) {
     document.querySelectorAll(".buy").forEach(a => {
       if (a.closest(".plan")) { a.textContent = t.soon; a.classList.add("soon"); a.setAttribute("aria-disabled", "true"); a.removeAttribute("href"); }
@@ -386,9 +427,14 @@ document.getElementById("beta").hidden = SALES_OPEN;
 document.getElementById("dl1").href = DOWNLOAD;
 document.getElementById("lang-pl").addEventListener("click", () => render("pl"));
 document.getElementById("lang-en").addEventListener("click", () => render("en"));
+document.getElementById("lang-ru").addEventListener("click", () => render("ru"));
 
 let start = "pl";
-try { start = localStorage.getItem("vb-lang") || ((navigator.language || "").toLowerCase().startsWith("pl") ? "pl" : "en"); } catch (e) {}
+try {
+  const nav = (navigator.language || "").toLowerCase().slice(0, 2);
+  start = localStorage.getItem("vb-lang") || (nav === "pl" ? "pl" : ["ru","uk","be","kk"].includes(nav) ? "ru" : "en");
+  if (!T[start]) start = "pl";
+} catch (e) {}
 render(start);
 }
 </script>
