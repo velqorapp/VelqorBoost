@@ -281,6 +281,7 @@ const ICONS = {
 
 const T = {
   pl: {
+    life:["Wszystko z Pro","Dostęp do wszystkiego na zawsze","Wszystkie przyszłe aktualizacje za darmo","2 komputery na klucz"],
     nFeat:"Funkcje", nPrice:"Cennik", nFaq:"FAQ",
     h1:"Szybszy Windows bez ryzyka",
     lead:"Velqor Boost usuwa śmieci i pamięć podręczną przeglądarek, wyłącza zbędne programy z autostartu i włącza sprawdzone ustawienia wydajności. Każdą zmianę można cofnąć.",
@@ -320,6 +321,7 @@ const T = {
     beta:"Velqor Boost jest teraz w becie: wszystkie funkcje Pro są za darmo. Sprzedaż ruszy wkrótce.", soon:"Wkrótce", betaBadge:"Beta: Pro za darmo"
   },
   en: {
+    life:["Everything in Pro","Access to everything, forever","All future updates free","2 PCs per key"],
     nFeat:"Features", nPrice:"Pricing", nFaq:"FAQ",
     h1:"A faster Windows, without the risk",
     lead:"Velqor Boost clears junk and browser caches, turns off startup apps you don't need and applies proven performance settings. Every change can be undone.",
@@ -359,6 +361,7 @@ const T = {
     beta:"Velqor Boost is in beta: every Pro feature is free right now. Sales start soon.", soon:"Coming soon", betaBadge:"Beta: Pro is free"
   },
   ru: {
+    life:["Всё, что есть в Pro","Доступ ко всему навсегда","Все будущие обновления бесплатно","2 компьютера на ключ"],
     nFeat:"Функции", nPrice:"Цены", nFaq:"FAQ",
     h1:"Быстрый Windows без риска",
     lead:"Velqor Boost удаляет мусор и кэш браузеров, отключает лишние программы в автозагрузке и включает проверенные настройки производительности. Любое изменение можно отменить.",
@@ -409,7 +412,7 @@ function render(lang) {
   document.getElementById("steps").innerHTML = t.steps.map(s => `<div><b>✓</b><span>${esc(s)}</span></div>`).join("");
   document.getElementById("lFree").innerHTML = t.free.map(([s,ok]) => `<li class="${ok?"":"no"}">${esc(s)}</li>`).join("");
   document.getElementById("lYear").innerHTML = [...t.pro, t.yearX].map(s => `<li>${esc(s)}</li>`).join("");
-  document.getElementById("lLife").innerHTML = [...t.pro, t.lifeX].map(s => `<li>${esc(s)}</li>`).join("");
+  document.getElementById("lLife").innerHTML = t.life.map(s => `<li>${esc(s)}</li>`).join("");
   document.getElementById("qa").innerHTML = t.qa.map(([q,a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
   document.getElementById("lang-pl").setAttribute("aria-pressed", lang === "pl");
   document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en");
