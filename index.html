@@ -256,7 +256,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 <footer>
   <div class="wrap">
     <span>© 2026 Velqor</span>
-    <a href="https://t.me/VelqorBoost" rel="noopener" style="color:inherit">Telegram: @VelqorBoost</a>
+    <a id="tg" href="https://t.me/velqorboostpl" rel="noopener" style="color:inherit">Telegram: @velqorboostpl</a>
     <span data-t="sup">Pomoc: Telegram @velqorfeedback · matitreti@gmail.com</span>
     <span data-t="mor">Sprzedawca i obsługa płatności: Polar Software Inc.</span>
   </div>
@@ -417,6 +417,8 @@ function render(lang) {
   document.getElementById("lang-pl").setAttribute("aria-pressed", lang === "pl");
   document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en");
   document.getElementById("lang-ru").setAttribute("aria-pressed", lang === "ru");
+  const tg = {pl:"velqorboostpl", en:"velqorboosten", ru:"VelqorBoost"}[lang];
+  const tgA = document.getElementById("tg"); tgA.href = "https://t.me/" + tg; tgA.textContent = "Telegram: @" + tg;
   if (!SALES_OPEN) {
     document.querySelectorAll(".buy").forEach(a => {
       if (a.closest(".plan")) { a.textContent = t.soon; a.classList.add("soon"); a.setAttribute("aria-disabled", "true"); a.removeAttribute("href"); }
